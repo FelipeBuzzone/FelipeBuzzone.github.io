@@ -30,4 +30,4 @@ Sistema voltado para a área da saúde com foco em agendamento de consultas, tri
 
 - **LinkedIn:** [https://www.linkedin.com/in/felipe-buzzone-b900623b5?trk=contact-info)
 - **E-mail:** buzzone750@email.com
-- **GitHub:** [github.com/buzzone308(https://github.com/buzzone308)
+- **GitHub:** [(https://github.com/buzzone308)
